@@ -9,8 +9,8 @@
 - Django (Basic)  
 
 ## 🚀 Projects
-- Django Intern Project  
-- LifeGuard-AI  
+- • Django Intern Project – Web app with CRUD operations
+- LifeGuard-AI – AI-based safety project (basic model)
 
 ## 📚 Currently Learning
 - JavaScript  
@@ -18,8 +18,7 @@
 ## 📫 Contact
 - Email: niturawat262@gmail.com  
 
-✨ Always learning and building new things!
-
+✨ ✨ Passionate about learning and building real-world projects
 <!--
 **nitu-rawat/nitu-rawat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

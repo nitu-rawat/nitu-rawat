@@ -1,4 +1,24 @@
-## Hi there 👋
+# Hi, I'm Nitu 👋  
+
+🎓 Computer Science Student  
+💻 Aspiring Software Developer  
+
+## 🔧 Skills
+- Python  
+- HTML, CSS  
+- Django (Basic)  
+
+## 🚀 Projects
+- Django Intern Project  
+- LifeGuard-AI  
+
+## 📚 Currently Learning
+- JavaScript  
+
+## 📫 Contact
+- Email: niturawat262@gmail.com  
+
+✨ Always learning and building new things!
 
 <!--
 **nitu-rawat/nitu-rawat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

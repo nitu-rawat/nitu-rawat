@@ -91,8 +91,6 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nitu-rawat&layout=compact&theme=tokyonight)
 
----
-
 ## 🤝 Let's Connect
 
 - 💼 LinkedIn: [Nitu Rawat](https://www.linkedin.com/in/nitu-rawat-a17417299/)

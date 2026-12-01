@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./github-banner.png"
+       width="100%"
+       alt="Nitu Rawat - AI/ML Engineer"/>
+</p>
 # Hi, I'm Nitu Rawat 👋
 
 ### Aspiring AI/ML Engineer | Python Developer | B.Tech CSE (AI & ML)
